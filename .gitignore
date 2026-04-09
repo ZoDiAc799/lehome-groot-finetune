@@ -1,0 +1,22 @@
+# Data (too large for git)
+data/raw/
+data/converted/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Obsidian internal
+obsidian-vault/.obsidian/workspace.json
